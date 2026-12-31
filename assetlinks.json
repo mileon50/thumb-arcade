@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.mileon50.twa",
-        "sha256_cert_fingerprints": ["DD:FC:7C:20:62:29:6C:87:3D:A1:EF:FA:54:56:55:2C:0A:1F:1B:37:1C:49:76:10:3F:AF:66:6F:66:2B:4D:35"]
-      }
-    }]
